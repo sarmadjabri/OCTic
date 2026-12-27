@@ -1,4 +1,7 @@
 matplotlib
 scikit-image
 numpy
-opencv-python-headless 
+opencv-python-headless
+torch
+torchvision
+pillow
