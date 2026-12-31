@@ -1,0 +1,18 @@
+{
+  "id": "sarmadj/octic-final-evaluation",
+  "title": "OCTic Final Evaluation",
+  "code_file": "OCTic.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "enable_gpu": true,
+  "enable_internet": false,
+  "is_private": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "docker_image_pinning_type": "latest",
+  "dataset_sources": [
+    "nafeesalmahadi/oct2026-retinal-oct2017-balanced-701515-split"
+  ],
+  "kernel_sources": [
+    "sarmadj/octic-gpu-resume"
+  ]
+}

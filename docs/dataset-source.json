@@ -1,0 +1,12 @@
+{
+  "title": "OCT2026 - Retinal OCT2017 Balanced 70/15/15 Split",
+  "subtitle": "A reorganized and balanced version of the original OCT2017 dataset.",
+  "creatorName": "Nafees Al Mahadi",
+  "totalBytes": 5779079152,
+  "licenseName": "CC BY-NC-SA 4.0",
+  "lastUpdated": "2026-04-02T09:08:30.743Z",
+  "currentVersionNumber": 1,
+  "verified_on": "2026-12-05",
+  "metadata_api": "https://www.kaggle.com/api/v1/datasets/view/nafeesalmahadi/oct2026-retinal-oct2017-balanced-701515-split",
+  "dataset_url": "https://www.kaggle.com/datasets/nafeesalmahadi/oct2026-retinal-oct2017-balanced-701515-split"
+}

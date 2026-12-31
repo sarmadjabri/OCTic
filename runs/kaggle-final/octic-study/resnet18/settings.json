@@ -1,0 +1,51 @@
+{
+  "lr": 0.0003,
+  "epochs": 100,
+  "model": "resnet18",
+  "weights": null,
+  "seed": 42,
+  "effective_batch_size": 32,
+  "microbatch_size": 8,
+  "weight_decay": 0.01,
+  "patience": 15,
+  "warmup_epochs": 5,
+  "optimizer": "AdamW",
+  "loss": "cross_entropy",
+  "schedule": "linear warmup then cosine",
+  "classes": [
+    "CNV",
+    "DME",
+    "DRUSEN",
+    "NORMAL"
+  ],
+  "manifest_sha256": "9e05f9037bb07e6fc9e033d074d7ffa3b91e6fa265a48cd5b30e55d0afcd2732",
+  "source": "https://www.kaggle.com/datasets/nafeesalmahadi/oct2026-retinal-oct2017-balanced-701515-split",
+  "preprocessing": "PIL L; bilinear 224x224; float64 /255; normalize with clean training mean and population SD; repeat grayscale into three channels",
+  "normalization": {
+    "mean": 0.19298175647498317,
+    "std": 0.21934807729001565
+  },
+  "device": "cuda",
+  "provenance": {
+    "python": "3.13.16",
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "numpy": "2.1.3",
+      "Pillow": "13.0.0",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0"
+    },
+    "git_commit": null,
+    "git_dirty": null,
+    "code_sha256": {
+      "__init__.py": "5de7cf7460f5e07238af2fa878e4aaa143efec733cc77f927e9955ebd59ea72c",
+      "models.py": "f60fbdb2e2462328bba3da925d2cb07a53ead6c05f2c696b6390ae2f16ef5c8a",
+      "data.py": "31b4189eec21e49c352b767495dbf17f8a3f4cbe1e12db53fed1061eb912526f",
+      "experiment.py": "51313592399280d695ae1c8794519b69dead65f95f20cdbaa7c487f941b3fa1d",
+      "__main__.py": "07390edbaa0c3c4b0fae66d1f99bfe6c81d070fb2d7f34008217bbaa9ab80d09"
+    }
+  },
+  "precision": "CUDA AMP float16, float32 validation",
+  "initial_device": "cpu"
+}
